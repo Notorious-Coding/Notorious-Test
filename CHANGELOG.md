@@ -1,5 +1,13 @@
 ﻿# Changelog
 
+## v6.1.1
+
+### Fixes 🐛
+
+- Docker containers are now removed with their anonymous volumes, which no longer pile up on the disk after each test
+  run. This applies to `DockerContainerInfrastructure`, to `DockerDatabaseInfrastructure`, and to the cleaning done by
+  DoggyDog after a test crash. Named volumes are not removed.
+
 ## v6.1.0
 
 ### Crash cleaning 🧹
