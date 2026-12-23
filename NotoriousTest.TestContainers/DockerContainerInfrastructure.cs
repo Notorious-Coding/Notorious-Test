@@ -34,6 +34,6 @@ public class
     public override async Task Destroy()
     {
         var client = new DockerClientBuilder().Build();
-        await client.Containers.RemoveContainerAsync(Container.Id, new ContainerRemoveParameters { Force = true });
+        await client.Containers.RemoveContainerAsync(Container.Id, new ContainerRemoveParameters { Force = true, RemoveVolumes = true });
     }
 }

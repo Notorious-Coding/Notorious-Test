@@ -13,7 +13,8 @@ namespace NotoriousTest.TestContainers
             DockerClient? client = new DockerClientBuilder().Build();
             await client.Containers.RemoveContainerAsync(metadata.ContainerID, new ContainerRemoveParameters
             {
-                Force = true
+                Force = true,
+                RemoveVolumes = true
             });
         }
     }
